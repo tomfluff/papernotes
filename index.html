@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Read the comments on a PDF next to the text they point at, reply to each one, and export the replies. Nothing leaves your machine." />
+    <meta name="theme-color" content="#3b0d47" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>PaperNotes</title>
+    <!-- Google tag (gtag.js): page analytics only. Papers and replies never leave the browser.
+         Injected after the load event so a slow or blocked analytics host never delays the app. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4DZS7N1SNP');
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4DZS7N1SNP';
+        document.head.appendChild(s);
+      });
+    </script>
+  </head>
+  <body>
+    <!--
+      Direction: Read and answer. The comment is the content; everything else only orients.
+      World: the author's instrument family (SlideNotes, VeasyGuide, QuAlly): brand purple ladder on
+      cool neutrals, Atkinson Hyperlegible, plum footer, rem sizing so browser zoom is the magnifier.
+      Signature: the comment number, drawn in the comment's own colour on the page, in its card
+      and in every export. Numbers tie the mark to the comment; colour never carries meaning alone.
+    -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

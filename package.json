@@ -1,0 +1,47 @@
+{
+  "name": "papernotes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Read the comments on a PDF in context, reply to each one, and export the replies. Fully client side.",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@11.29.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "demo-paper": "node scripts/make-demo-paper.mjs"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-mono": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/lexend": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "@fontsource/merriweather": "^5.3.1",
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/opendyslexic": "^5.3.1",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "docx": "^9.18.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

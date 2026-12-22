@@ -1,0 +1,32 @@
+/* Themes beyond SlideNotes' light and dark. The app always sets data-theme to the resolved theme,
+   so these follow tokens.css and win over its prefers-color-scheme block at equal specificity. */
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='hc-dark'] {
+  --bg: #000000; --surface: #000000; --surface-2: #1a1a1a; --surface-3: #262626;
+  --line: #ffffff; --line-strong: #ffffff; --ink: #ffffff; --muted: #ffffff;
+  --accent: #ffd60a; --accent-hover: #ffe14d; --accent-ink: #000000; --accent-soft: #332b00;
+  --ring: #00e5ff; --current: #00e5ff; --select-bg: #ffd60a; --select-ink: #000000;
+  --ok: #4fd095; --on-ok: #000000; --danger: #ff7b6b; --on-danger: #000000; --danger-soft: #3a1c18;
+  --page-bg: #000000;
+  color-scheme: dark;
+}
+:root[data-theme='hc-light'] {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f0f0f0; --surface-3: #e2e2e2;
+  --line: #000000; --line-strong: #000000; --ink: #000000; --muted: #000000;
+  --accent: #0000c8; --accent-hover: #00009a; --accent-ink: #ffffff; --accent-soft: #e6e6ff;
+  --ring: #c80000; --current: #c80000; --select-bg: #ffff00; --select-ink: #000000;
+  --ok: #006b3c; --on-ok: #ffffff; --danger: #b00020; --on-danger: #ffffff; --danger-soft: #fde7ea;
+  --page-bg: #ffffff;
+  color-scheme: light;
+}
+:root[data-theme='sepia'] {
+  --bg: #efe6d2; --surface: #fbf5e8; --surface-2: #f2e8d3; --surface-3: #e9ddc4;
+  --line: #b8a382; --line-strong: #7d6a50; --ink: #2b2116; --muted: #4d3d2a;
+  --accent: #7b2cbf; --accent-hover: #6a23a8; --accent-ink: #ffffff; --accent-soft: #eadcf2;
+  --ring: #7b2cbf; --current: #7b2cbf; --select-bg: #f5c96b; --select-ink: #2b2116;
+  --ok: #1a6b47; --on-ok: #ffffff; --danger: #a3122f; --on-danger: #ffffff; --danger-soft: #f6dcd5;
+  --page-bg: #fbf5e8;
+  color-scheme: light;
+}
+/* High contrast: every boundary at full strength. */
+:root[data-theme^='hc'] { --shadow: none; --shadow-pop: 0 0 0 2px var(--line); }
